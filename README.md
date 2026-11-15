@@ -1,65 +1,54 @@
-<h1 align="center">Hello 👋! My name is Sebastián.</h1>
-
-###
-
-<p align="left">I am a passionate software developer with a constant professional growth. I dedicate myself to developing innovative applications and am always in search of learning new technologies and methodologies to improve my skills.</p>
-
-###
 
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="40" alt="angularjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" height="40" alt="intellij logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="php logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="40" alt="express logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="40" alt="go logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg" height="40" alt="graphql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="40" alt="kubernetes logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" alt="spring logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
-  <img width="12" />
-  <img src="https://nestjs.com/img/logo-small.svg" height="40" alt="nestjs logo"  />
+
+# Hey, I'm Sebastián 👋
+
+**Software Engineer · Curious mind · Builder of things**
+
+*I like understanding how things work. And then building my own version.*
+
+🇨🇱 Chile · [LinkedIn](https://www.linkedin.com/in/sorodriguezz/) · [Medium](https://medium.com/@s.rodriguezzapata01)
+
 </div>
 
-###
+### A bit about me
 
-<br clear="both">
+I'm a full-stack developer who enjoys going beyond writing code: understanding systems, questioning design decisions, exploring new technologies, and turning random ideas into working software.
+
+I'm particularly interested in **software architecture, developer experience, local AI, and agentic systems**. I enjoy building useful applications, but I also love creating the tools behind them.
+
+### Things I'm building
+
+- 🧩 **[MODAI](https://github.com/sorodriguezz/MODAI)** — A modular ecosystem for AI agents, skills, harnesses and reusable knowledge.
+- 💻 **[CodeFlow](https://github.com/sorodriguezz/code-flow)** — A unified desktop workspace for developers, Git, tools and AI.
+- ✨ **[AICode](https://github.com/sorodriguezz/AICode)** — A lightweight, extensible code editor that grows through mods.
+
+<details>
+<summary><b>More experiments & open-source projects</b></summary>
+
+<br>
+
+- 🎨 **[AICreativeStudio](https://github.com/sorodriguezz/AICreativeStudio)** — A private, AI-powered creative workspace for images.
+- 🎙️ **[AIMeetings](https://github.com/sorodriguezz/AIMeetings)** — Private meeting transcription and AI summaries.
+- 🧊 **[AI3D](https://github.com/sorodriguezz/AI3D)** — AI-assisted CAD and 3D printing.
+- 📚 **[AIBook](https://github.com/sorodriguezz/AIBook)** — Local AI-powered book translation.
+- 🐳 **[LiteDock](https://github.com/sorodriguezz/lite-dock)** — Lightweight Docker management for Windows.
+- 📦 **[craft-kit](https://github.com/sorodriguezz/craft-kit)** — TypeScript utilities, algorithms and data structures.
+- 🛡️ **[nest-resilience](https://github.com/sorodriguezz/nest-resilience)** — Resilience patterns for NestJS.
+- 🔌 **[IRIS MCP](https://github.com/sorodriguezz/iris-mcp-intelligence)** — MCP tooling for InterSystems IRIS.
+
+</details>
+
+### What keeps me curious
+
+- 🧠 **AI & agents** — Local LLMs, MCP, harness engineering and autonomous workflows.
+- 🏗️ **Software architecture** — Distributed systems, design patterns and scalable applications.
+- 🛠️ **Building & experimenting** — Desktop apps, self-hosting, infrastructure and hardware.
+
+---
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/sorodriguezz/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.instagram.com/ghost_boy.js" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo"  />
-  </a>
-  <a href="https://medium.com/@s.rodriguezzapata01" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/medium/default.svg" width="52" height="40" alt="medium logo"  />
-  </a>
-  <a href="https://stackoverflow.com/users/11771422/sebastian-rodriguez-zapata" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/stackoverflow/default.svg" width="52" height="40" alt="stackoverflow logo"  />
-  </a>
-  <a href="https://x.com/s_o_rodriguez_z" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="52" height="40" alt="twitter logo"  />
-  </a>
-</div>
 
-###
+*There's always something new to understand, build or improve.*
+
+</div>
