@@ -7,7 +7,7 @@
 
 *I like understanding how things work. And then building my own version.*
 
-🇨🇱 Chile · [LinkedIn](https://www.linkedin.com/in/sorodriguezz/) · [Medium](https://medium.com/@s.rodriguezzapata01)
+🇨🇱 Chile · [LinkedIn](https://www.linkedin.com/in/sorodriguezz/) · [Medium](https://medium.com/@sorodriguezz)
 
 </div>
 
