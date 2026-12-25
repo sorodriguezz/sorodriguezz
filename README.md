@@ -22,6 +22,9 @@ I'm particularly interested in **software architecture, developer experience, lo
 - 🧩 **[MODAI](https://github.com/sorodriguezz/MODAI)** — A modular ecosystem for AI agents, skills, harnesses and reusable knowledge.
 - 💻 **[CodeFlow](https://github.com/sorodriguezz/code-flow)** — A unified desktop workspace for developers, Git, tools and AI.
 - ✨ **[AICode](https://github.com/sorodriguezz/AICode)** — A lightweight, extensible code editor that grows through mods.
+- 🌿 **[GitFlow](https://github.com/sorodriguezz/GitFlow)** — A lightweight visual Git client built around the commit graph.
+- 🗄️ **[DBFlow](https://github.com/sorodriguezz/DBFlow)** — A lightweight desktop client for databases, data files and message brokers.
+- 📡 **[APIFlow](https://github.com/sorodriguezz/APIFlow)** — A local-first API client for HTTP, GraphQL, gRPC, WebSocket and more.
 
 <details>
 <summary><b>More experiments & open-source projects</b></summary>
