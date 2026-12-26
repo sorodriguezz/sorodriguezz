@@ -25,7 +25,7 @@ I'm particularly interested in **software architecture, developer experience, lo
 - 🌿 **[GitFlow](https://github.com/sorodriguezz/GitFlow)** — A lightweight visual Git client built around the commit graph.
 - 🗄️ **[DBFlow](https://github.com/sorodriguezz/DBFlow)** — A lightweight desktop client for databases, data files and message brokers.
 - 📡 **[APIFlow](https://github.com/sorodriguezz/APIFlow)** — A local-first API client for HTTP, GraphQL, gRPC, WebSocket and more.
-- ⌨️ ConsoleFlow — A desktop terminal for running multiple projects and AI coding agents side by side.
+- ⌨️ **[ConsoleFlow](https://github.com/sorodriguezz/ConsoleFlow)** — A desktop terminal for running multiple projects and AI coding agents side by side.
 
 <details>
 <summary><b>More experiments & open-source projects</b></summary>
