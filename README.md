@@ -41,7 +41,7 @@ I'm particularly interested in **software architecture, developer experience, lo
 - 📦 **[craft-kit](https://github.com/sorodriguezz/craft-kit)** — TypeScript utilities, algorithms and data structures.
 - 🛡️ **[nest-resilience](https://github.com/sorodriguezz/nest-resilience)** — Resilience patterns for NestJS.
 - 🔌 **[IRIS MCP](https://github.com/sorodriguezz/iris-mcp-intelligence)** — MCP tooling for InterSystems IRIS.
-- 📜 **[Trello MCP]}(https://github.com/sorodriguezz/mcp-trello)** - MCP tooling for Trello.
+- 📜 **[Trello MCP](https://github.com/sorodriguezz/mcp-trello)** - MCP tooling for Trello.
 
 </details>
 
