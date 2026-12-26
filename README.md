@@ -26,6 +26,7 @@ I'm particularly interested in **software architecture, developer experience, lo
 - 🗄️ **[DBFlow](https://github.com/sorodriguezz/DBFlow)** — A lightweight desktop client for databases, data files and message brokers.
 - 📡 **[APIFlow](https://github.com/sorodriguezz/APIFlow)** — A local-first API client for HTTP, GraphQL, gRPC, WebSocket and more.
 - ⌨️ **[ConsoleFlow](https://github.com/sorodriguezz/ConsoleFlow)** — A desktop terminal for running multiple projects and AI coding agents side by side.
+- 🔮 **Runeval** `Coming soon` — A high-performance, type-safe business rules engine for JavaScript and TypeScript, with rule compilation, conflict detection and explainable decisions.
 
 <details>
 <summary><b>More experiments & open-source projects</b></summary>
